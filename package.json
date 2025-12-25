@@ -1,0 +1,8 @@
+{
+  "name": "code-review-ai",
+  "scripts": {
+    "install-all": "cd BackEnd && npm install && cd ../Frontend && npm install",
+    "build": "cd Frontend && npm run build",
+    "start": "node BackEnd/server.js"
+  }
+}
